@@ -1,0 +1,2 @@
+# Self-study course
+I designed with Claude a 12-week DevOps course with a detailed hour-by-hour plan, based on the general information provided by my professor about this *culture*. I'm driven by a strong passion for self-directed learning and the productive use of AI models. Now, I want to leverage that drive to get more involved in my career, build my portfolio and publish increasingly high quality projects. 
